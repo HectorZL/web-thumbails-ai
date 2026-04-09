@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+package-lock.json
+frontend/package-lock.json
+
+# Next.js / Frontend
+.next/
+frontend/.next/
+out/
+frontend/out/
+build/
+frontend/build/
+.vercel
+frontend/.vercel
+next-env.d.ts
+frontend/next-env.d.ts
+
+# Python / Backend
+__pycache__/
+backend/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+backend/.pytest_cache/
+venv/
+backend/venv/
+.env
+backend/.env
+frontend/.env
+
+# Misc
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.swc/
+frontend/.swc/
+*.tsbuildinfo
+frontend/*.tsbuildinfo

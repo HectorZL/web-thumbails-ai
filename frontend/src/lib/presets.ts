@@ -1,0 +1,96 @@
+/**
+ * Style presets for gaming thumbnails.
+ * Each preset defines font, colors, and effects.
+ * Text and subject are auto-centered on canvas.
+ */
+
+import { StylePreset } from "@/types/thumbnail.types";
+
+export const STYLE_PRESETS: StylePreset[] = [
+  {
+    id: "mrbeast",
+    name: "🔥 MrBeast",
+    description: "Bold, high-energy YouTube style",
+    fontFamily: "Anton",
+    fontSize: 140,
+    fontColor: "#FFD700",
+    strokeColor: "#000000",
+    strokeWidth: 6,
+    textPosition: { top: 360, left: 640 },
+    subjectScale: 1.0,
+    blurRadius: 0,
+    brightness: 0.8,
+  },
+  {
+    id: "cyberpunk",
+    name: "⚡ Cyberpunk",
+    description: "Neon glow futuristic style",
+    fontFamily: "Bebas Neue",
+    fontSize: 130,
+    fontColor: "#00FFFF",
+    strokeColor: "#FF00FF",
+    strokeWidth: 4,
+    textPosition: { top: 360, left: 640 },
+    subjectScale: 1.0,
+    blurRadius: 2,
+    brightness: 0.7,
+  },
+  {
+    id: "retro",
+    name: "🕹️ Retro",
+    description: "Classic 80s arcade vibes",
+    fontFamily: "Press Start 2P",
+    fontSize: 70,
+    fontColor: "#FF6B35",
+    strokeColor: "#1A1A2E",
+    strokeWidth: 4,
+    textPosition: { top: 360, left: 640 },
+    subjectScale: 1.0,
+    blurRadius: 0,
+    brightness: 0.9,
+  },
+  {
+    id: "minimal",
+    name: "✨ Minimal",
+    description: "Clean, modern, sleek look",
+    fontFamily: "Inter",
+    fontSize: 100,
+    fontColor: "#FFFFFF",
+    strokeColor: "#000000",
+    strokeWidth: 3,
+    textPosition: { top: 360, left: 640 },
+    subjectScale: 1.0,
+    blurRadius: 4,
+    brightness: 0.8,
+  },
+  {
+    id: "horror",
+    name: "💀 Horror",
+    description: "Dark, eerie atmosphere",
+    fontFamily: "Anton",
+    fontSize: 140,
+    fontColor: "#FF0000",
+    strokeColor: "#000000",
+    strokeWidth: 6,
+    textPosition: { top: 360, left: 640 },
+    subjectScale: 1.0,
+    blurRadius: 1,
+    brightness: 0.5,
+  },
+  {
+    id: "esports",
+    name: "🏆 Esports",
+    description: "Competitive gaming tournament feel",
+    fontFamily: "Bebas Neue",
+    fontSize: 130,
+    fontColor: "#FFFFFF",
+    strokeColor: "#4A00E0",
+    strokeWidth: 5,
+    textPosition: { top: 360, left: 640 },
+    subjectScale: 1.0,
+    blurRadius: 3,
+    brightness: 0.6,
+  },
+];
+
+export const DEFAULT_PRESET = STYLE_PRESETS[0];
