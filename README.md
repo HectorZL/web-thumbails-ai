@@ -43,8 +43,35 @@ ThumbnailAI is a powerful and easy-to-use tool designed specifically for gaming 
 ## 🛠️ Tecnologías / Tech Stack
 
 - **Backend**: FastAPI (Python), Rembg (AI), PIL (Pillow).
-- **Frontend**: Next.js 14, React, Tailwind CSS, HTML5 Canvas.
-- **Tooling**: Uvicorn, Lucide Icons.
+- **Frontend**: Next.js 16, React 19, Tailwind CSS, Fabric.js (Canvas).
+- **Tooling**: Uvicorn, Luciide Icons.
+
+## 📋 Requisitos de Hardware / Hardware Requirements
+
+### GPU & VRAM
+- **Recomendado**: Tarjeta gráfica NVIDIA con **2GB VRAM** o más (para aceleración por hardware vía ONNX Runtime).
+- **Mínimo**: Puede funcionar solo con CPU y **8GB de RAM**, aunque el procesamiento de imagen será notablemente más lento.
+- **Nota**: El modelo `u2net` es ligero, pero requiere una descarga inicial de ~170MB de datos del modelo.
+
+### Software
+- **Python 3.9+**
+- **Node.js 18+**
+- **S.O.**: Windows (soporte nativo para `.bat`), Linux/Mac (vía ejecución manual).
+
+## 📦 Dependencias Principales / Key Dependencies
+
+| Componente | Dependencias Clave |
+| :--- | :--- |
+| **Backend** | `fastapi`, `rembg` (U2Net), `pillow`, `onnxruntime` |
+| **Frontend** | `next.js`, `react`, `fabric` (para el lienzo interactivo) |
+
+## 🌟 Mejores Prácticas / Best Practices
+
+### Para Miniaturas Profesionales:
+1.  **Calidad de Imagen**: Sube capturas de pantalla con resolución mínima de **1080p**. Evita imágenes pixeladas o con mucho ruido digital.
+2.  **Encuadre del Sujeto**: Asegúrate de que el personaje principal esté bien definido y no se mezcle cromáticamente con el fondo para que la IA haga un recorte perfecto.
+3.  **Iluminación**: Las imágenes con buen contraste entre el sujeto y el fondo facilitan el trabajo de las herramientas de eliminación de fondo.
+4.  **Títulos**: Usa textos cortos y de alto impacto. Los colores vibrantes (amarillo, rojo, cian) con bordes (stroke) negros suelen funcionar mejor en YouTube.
 
 ## 📂 Estructura del Proyecto / Project Structure
 
